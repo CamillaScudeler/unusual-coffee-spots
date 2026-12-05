@@ -1,0 +1,156 @@
+:root {
+    --principal-color: #57382C;
+    --secondary-color: #F5EBDD;
+    --accent-color: #D58A45;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: var(--principal-color);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 6%;
+    background-color: var(--secondary-color);
+    position: relative;
+    z-index: 10;
+}
+
+.logo a {
+    color: var(--principal-color);
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    background: none;
+    border: none;
+    color: var(--principal-color);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.navigation {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 6%;
+    background-color: var(--principal-color);
+    padding: 20px;
+    gap: 15px;
+    z-index: 20;
+}
+
+.navigation a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navigation a:hover {
+    color: var(--accent-color);
+}
+
+.navigation.show {
+    display: flex;
+}
+
+.hero {
+    height: 85vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../images/background.jpeg");
+    background-size: cover;
+    background-position: center;
+    filter: blur(5px);
+    transform: scale(1.05);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: var(--secondary-color);
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: var(--accent-color);
+    color: var(--principal-color);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: var(--secondary-color);
+}
+
+.about {
+    padding: 80px 10%;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+    }
+
+    .hero-button {
+        font-size: 14px;
+        padding: 12px 22px;
+    }
+}
