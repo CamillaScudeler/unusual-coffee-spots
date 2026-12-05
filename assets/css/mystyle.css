@@ -86,7 +86,7 @@ header {
     height: 100%;
     background-image: url("../images/background.jpeg");
     background-size: cover;
-    background-position: center;
+    background-position: center 35%;
     filter: blur(5px);
     transform: scale(1.05);
 }
@@ -123,7 +123,7 @@ header {
 }
 
 .about {
-    padding: 80px 10%;
+    padding: 45px 10%;
     text-align: center;
     background-color: var(--secondary-color);
 }
@@ -140,6 +140,81 @@ header {
     margin: 0 auto;
 }
 
+.coffee-spots {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.coffee-spots h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.spots-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.spot-card {
+    background-color: white;
+    padding: 40px 20px;
+    border-radius: 10px;
+}
+
+.spot-card h3 {
+    font-size: 24px;
+}
+
+.footer {
+    background-color: var(--principal-color);
+    color: var(--secondary-color);
+    padding: 20px 8% 12px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 25px;
+}
+
+.footer-info {
+    text-align: left;
+}
+
+.footer h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.map-container {
+    width: 40%;
+    max-width: 450px;
+    flex-shrink: 0;
+}
+
+.map-container iframe {
+    border-radius: 10px;
+}
+
+.footer-credit {
+    text-align: center;
+    font-size: 13px;
+    margin: 12px 0 0;
+}
+
+h1, h2, h3, p, a, button {
+    font-family: "Times New Roman", serif;
+}
+
 @media (max-width: 768px) {
     .hero-content h1 {
         font-size: 35px;
@@ -152,5 +227,27 @@ header {
     .hero-button {
         font-size: 14px;
         padding: 12px 22px;
+    }
+}
+
+/* RESPONSIVE GRID */
+@media (max-width: 768px) {
+    .spots-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RESPONSIVE FOOTER */
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+    }
+
+    .footer-info {
+        text-align: center;
+    }
+
+    .map-container {
+        width: 100%;
     }
 }
