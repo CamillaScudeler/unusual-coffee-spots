@@ -1,0 +1,139 @@
+---
+title: "Unusual Coffee Spots"
+author: "Camilla Scudeler"
+format:
+  revealjs:
+    footer: "[Unusual Coffee Spots](https://github.com/CamillaScudeler/unusual-coffee-spots)&nbsp;&nbsp;&nbsp;"
+    theme: [serif]
+    css: styles.css
+    preview-links: auto
+    link-external-newwindow: true
+    slide-number: c/t
+    chalkboard:
+      boardmarker-width: 2
+    mermaid:
+      theme: dark
+      fontSize: 12
+from: markdown+emoji
+execute:
+  echo: true
+---
+
+## The Idea {.spacious}
+
+Milan is a city full of cafés, each with its own atmosphere and character. The idea behind this project came from the desire to discover places that offer something different from the usual coffee shop experience.
+
+Unusual Coffee Spots is a guide to discovering unique cafés and unexpected experiences across Milan.
+
+The project aims to help people find unusual places to enjoy a coffee and experience the city in a different way.
+
+## Target Audience {.spacious}
+
+The project is mainly aimed at:
+
+- **Young adults and students** looking for new places to explore in Milan.
+- **Tourists and visitors** interested in discovering cafés beyond the usual tourist destinations.
+- **Coffee lovers** who look for a different experience.
+
+The website is designed for people who want to discover the city through experiences that are out of the ordinary.
+
+## The Four Coffee Spots {.spacious}
+
+The website features four cafés in Milan, each offering a different experience.
+
+- **Fioraio Bianchi Caffè** – A café combining flowers, coffee and an elegant Parisian atmosphere.
+- **Crazy Cat Café** – A café where guests can enjoy coffee in the company of cats.
+- **Da Vittorio Café Louis Vuitton** – A meeting point between coffee and luxury.
+- **Bar Luce** – A café located inside Fondazione Prada and inspired by vintage aesthetics and the world of cinema.
+
+## The Website Design
+
+The project is developed as a single-page website, with all the main information organized into four sections.
+
+- **Home:** a hero section featuring a background image, the project title, a subtitle and a call-to-action button.
+- **About:** a short introduction to the idea behind the project.
+- **Coffee Spots:** four cards presenting the cafés, with photos, descriptions and links to their websites. Fioraio Bianchi Caffè and Crazy Cat Café feature image carousels.
+- **Find Us:** a footer section with information about Milan and an embedded Google Maps map.
+
+### Design Choices
+
+- A colour palette inspired by coffee tones: brown, beige and caramel.
+- A hamburger menu for navigation.
+- A responsive layout adapted to different screen sizes.
+
+## Technologies Used {.spacious}
+
+- **HTML:** used to define the structure and content of the webpage.
+- **CSS:** used to style the website, define the colour palette, manage layouts and create the responsive design.
+- **JavaScript:** used to implement the interactive hamburger menu.
+- **Bootstrap:** used as a CSS and JavaScript framework to support the website's layout and components, including image carousels for some cafés.
+- **Bootstrap Icons:** used to include icons in the navigation area and footer.
+
+**Development tools:** Visual Studio Code and GitHub Pages.
+
+## Development Process
+
+1. **Planning:** defining the project idea, selecting the four cafés and identifying the target audience.
+2. **HTML structure:** creating the main sections and organizing the website content.
+3. **CSS:** designing the layout, choosing the colour palette and adapting the website to different screen sizes.
+4. **JavaScript:** implementing the interactive hamburger menu.
+5. **Bootstrap:** including Bootstrap and Bootstrap Icons, with image carousels and social media icons.
+6. **Testing and improvements:** checking the website's appearance, navigation and responsiveness.
+
+The project was developed gradually, with continuous adjustments.
+
+## Social Media Strategy {.spacious}
+
+The project could expand its online presence:
+
+- **Instagram:** sharing photos, Stories and Reels of the cafés.
+- **Facebook:** reaching a wider audience and sharing updates about new cafés.
+- **WhatsApp:** creating a channel to share real-time updates and announcements.
+
+These channels could increase visibility, attract visitors and create a community around the project.
+
+## Email Marketing Strategy {.spacious}
+
+- **Monthly newsletter:** featuring a selected café and new discoveries.
+- **Visual content:** photos, short descriptions and useful information.
+- **Links:** directing readers to the website and the cafés' official pages.
+- **Goal:** encouraging readers to explore unusual coffee spots across Milan.
+
+The newsletter could become another way to keep visitors engaged and promote the project.
+
+## Future Developments {.spacious}
+
+In the future, the project could be expanded in several ways:
+
+- **More locations and regular updates:** adding new coffee spots and keeping information up to date.
+- **User ratings:** allowing visitors to rate each café from 1 to 5 stars.
+- **Interactive map:** showing all the featured cafés and their locations.
+
+The long-term goal is to turn the website into a wider guide for discovering unique cafés.
+
+## Lessons Learned
+
+While working on this project, I learned how different tools used in web development work together and that even small changes in the code (such as a symbol), a line of CSS or a spacing adjustment can make a significant difference to the final result.
+
+I also learned to identify errors, test different solutions and improve the website step by step.
+
+**Working on this project helped me to:**
+
+- Become more confident in organizing website content and designing responsive layouts.
+
+- Gain practical experience with HTML, CSS and GitHub.
+
+- Pay more attention to details and the overall user experience.
+
+## AI Use
+
+ChatGPT was used as a support tool during the development of this project.
+
+It helped with:
+
+- **HTML and CSS:** understanding code structure, explaining concepts and exploring styling solutions.
+- **JavaScript:** understanding the hamburger menu code and troubleshooting errors.
+- **Debugging and code review:** identifying errors and problems, suggesting possible solutions and improving existing code.
+- **Presentation:** proofreading and improving the wording of the presentation slides.
+
+All AI suggestions were reviewed and adapted throughout the development process. ChatGPT was used for explanations, suggestions and guidance, while the project structure, design choices and implementation were developed and reviewed by me, according to my own decisions, requirements and preferences.

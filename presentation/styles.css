@@ -1,0 +1,38 @@
+.reveal-viewport {
+    background: #F5EBDD;
+}
+
+.reveal {
+    font-size: 30px;
+    color: #57382C;
+}
+
+.reveal h1, .reveal h2, .reveal h3 {
+    color: #57382C;
+}
+
+.reveal .slides section h1 {
+    font-size: 1.8em;
+}
+
+.reveal .slides section h2 {
+    font-size: 1.5em;
+}
+
+.reveal .slides section h3 {
+    font-size: 1.2em;
+}
+
+.reveal .slides section p,
+.reveal .slides section li {
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+.reveal .slides section.spacious li {
+    margin-bottom: 0.85em;
+}
+
+.reveal .slides section.spacious p {
+    margin-bottom: 1.3em;
+}

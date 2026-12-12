@@ -13,6 +13,11 @@
 <body>
     <header>
 
+        <a href="https://www.instagram.com/" target="_blank" class="instagram-link">
+           <i class="bi bi-instagram"></i>
+           <span>Find us on IG</span>
+        </a>
+
         <button class="menu-toggle" id="menu-toggle">
             ☰
         </button>
@@ -27,8 +32,8 @@
 
     <section id="home" class="hero">
        <div class="hero-content">
+          <p class="hero-intro">Discover Milan</p>
           <h1>UNUSUAL COFFEE SPOTS</h1>
-          <p>Discover Milan</p>
           <a href="#coffee-spots" class="hero-button">EXPLORE THE SPOTS</a>
        </div>
     </section>
@@ -43,41 +48,116 @@
     </section>
 
     <section id="coffee-spots" class="coffee-spots">
-        <h2>DISCOVER THE SPOTS</h2>
+         <h2>DISCOVER THE SPOTS</h2>
 
         <div class="spots-container">
 
-         <div class="spot-card">
-            <h3>Fioraio Bianchi Caffè</h3>
-         </div>
+            <div class="spot-card">
+               <h3>Fioraio Bianchi Caffè</h3>
+               <div id="fioraioCarousel" class="carousel slide">
+               
+                <div class="carousel-inner">
 
-         <div class="spot-card">
-            <h3>Rabbit Hole Cafè</h3>
-         </div>
+                 <div class="carousel-item active">
+                    <img src="assets/images/fioraio-bianchi.jpeg" class="d-block w-100" alt="Fioraio Bianchi Caffè">
+                 </div>
 
-         <div class="spot-card">
-            <h3>Da Vittorio Café Louis Vuitton</h3>
-         </div>
+                <div class="carousel-item">
+                   <img src="assets/images/fioraio-bianchi1.jpeg" class="d-block w-100" alt="Fioraio Bianchi Caffè">
+                </div>
+            </div>
 
-         <div class="spot-card">
-            <h3>Crazy Cat Café</h3>
-         </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#fioraioCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
 
-        </div>
+            <button class="carousel-control-next" type="button" data-bs-target="#fioraioCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+            </div>
+
+               <p>A charming café surrounded by flowers in the heart of Milan.</p>
+               <a href="https://www.fioraiobianchicaffe.it/" target="_blank" rel="noopener noreferrer">
+                  Visit the official website
+               </a>
+            </div>
+
+            <div class="spot-card">
+              <h3>Crazy Cat Café</h3>
+              <div id="crazyCatCarousel" class="carousel slide">
+
+              <div class="carousel-inner">
+
+              <div class="carousel-item active">
+                <img src="assets/images/crazy-cat.jpeg" class="d-block w-100" alt="Crazy Cat Café">
+              </div>
+
+              <div class="carousel-item">
+                <img src="assets/images/crazy-cat1.jpeg" class="d-block w-100" alt="Crazy Cat Café">
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#crazyCatCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#crazyCatCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+            </div>
+
+              <p>A cosy café where visitors can enjoy coffee in the company of cats.</p>
+              <a href="https://crazycatcafe.it/" target="_blank" rel="noopener noreferrer">
+                  Visit the official website
+              </a>
+            </div>
+
+            <div class="spot-card">
+              <h3>Da Vittorio Café Louis Vuitton</h3>
+              <img src="assets/images/louis-vuitton.jpeg"
+                   class="spot-image"
+                   alt="Da Vittorio Café Louis Vuitton">
+              <p>A refined café where Italian elegance meets the luxury of Louis Vuitton.</p>
+              <a href="https://it.louisvuitton.com/ita-it/magazine/articoli/milano-montenapoleone#the-cafe" target="_blank" rel="noopener noreferrer">
+                  Visit the official website
+              </a>
+            </div>
+
+            <div class="spot-card">
+              <h3>Bar Luce</h3>
+              <img src="assets/images/"
+                   class="spot-image"
+                   alt="Bar Luce">
+              <p>A café located inside Fondazione Prada, designed by Wes Anderson and inspired by vintage aesthetics and the world of cinema.</p>
+              <a href="https://www.fondazioneprada.org/barluce/" target="_blank" rel="noopener noreferrer">
+                  Visit the official website
+              </a>
+            </div>
+         </div>
     </section>
+        
 
     <footer id="footer" class="footer">
     
     <div class="footer-content">
       <div class="footer-info">
-         <h2>FIND US IN MILAN</h2>
+         <h2>VISIT MILAN</h2>
          <p>Discover unusual places around the city.</p>
-      </div>
 
+         <div class="footer-social">
+            <p>COMING SOON:</p>
+
+            <div class="social-icons">
+               <i class="bi bi-facebook"></i>
+               <i class="bi bi-whatsapp"></i>
+               <i class="bi bi-envelope"></i>
+            </div>
+         </div>
+      </div>
+      
      <div class="map-container">
         <iframe
             src="https://www.google.com/maps?q=Milan,Italy&output=embed"
-            width="100%"
             height="110"
             style="border:0;"
             allowfullscreen=""
