@@ -52,7 +52,7 @@ The project is developed as a single-page website, with all the main information
 
 - **Home:** a hero section featuring a background image, the project title, a subtitle and a call-to-action button.
 - **About:** a short introduction to the idea behind the project.
-- **Coffee Spots:** four cards presenting the cafés, with photos, descriptions and links to their websites. Fioraio Bianchi Caffè and Crazy Cat Café feature image carousels.
+- **Coffee Spots:** four cards presenting the cafés, with photos, descriptions and links to their websites. Three of them feature image carousels.
 - **Find Us:** a footer section with information about Milan and an embedded Google Maps map.
 
 ### Design Choices
@@ -66,7 +66,7 @@ The project is developed as a single-page website, with all the main information
 - **HTML:** used to define the structure and content of the webpage.
 - **CSS:** used to style the website, define the colour palette, manage layouts and create the responsive design.
 - **JavaScript:** used to implement the interactive hamburger menu.
-- **Bootstrap:** used as a CSS and JavaScript framework to support the website's layout and components, including image carousels for some cafés.
+- **Bootstrap:** used as a CSS and JavaScript framework to support the website's layout and components, including image carousels for three cafés.
 - **Bootstrap Icons:** used to include icons in the navigation area and footer.
 
 **Development tools:** Visual Studio Code and GitHub Pages.

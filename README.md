@@ -1,5 +1,11 @@
 # ExamProject
 
+## About the Project
+
+Unusual Coffee Spots is a guide to discovering unique cafés across Milan.
+The project aims to help people find unusual places to enjoy a coffee and experience the city in a different way.
+Each café offers its own atmosphere and character.
+
 ## AI Use
 
 ChatGPT was used as a support tool during the development of this project, particularly explaining HTML, CSS and JavaScript concepts, debugging, code review and proofreading slide text.
