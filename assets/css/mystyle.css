@@ -219,12 +219,19 @@ header {
     object-fit: cover;
     border-radius: 8px;
     display: block;
-    margin: 20px 0;
 }
 
 .spot-card p {
     font-size: 17px;
     line-height: 1.5;
+}
+
+.spot-card .carousel {
+    margin: 20px 0;
+}
+
+.spot-card .spot-image {
+    margin: 20px 0;
 }
 
 .footer {
