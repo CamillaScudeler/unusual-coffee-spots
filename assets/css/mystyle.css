@@ -202,6 +202,8 @@ header {
 .spot-card a {
     color: var(--principal-color);
     text-decoration: underline;
+    display: block;
+    margin-top: 8px;
 }
 
 .spot-card .carousel img {
@@ -298,6 +300,10 @@ header {
     text-align: center;
     font-size: 13px;
     margin: 12px 0 0;
+}
+
+.footer-credit a {
+    color: var(--secondary-color);
 }
 
 h1, h2, h3, p, a, button {

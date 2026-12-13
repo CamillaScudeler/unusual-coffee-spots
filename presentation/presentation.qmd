@@ -52,7 +52,7 @@ The project is developed as a single-page website, with all the main information
 
 - **Home:** a hero section featuring a background image, the project title, a subtitle and a call-to-action button.
 - **About:** a short introduction to the idea behind the project.
-- **Coffee Spots:** four cards presenting the cafés, with photos, descriptions and links to their websites. Three of them feature image carousels.
+- **Coffee Spots:** four cards presenting the cafés, with photos, descriptions and links to their websites and locations. Three of them feature image carousels.
 - **Find Us:** a footer section with information about Milan and an embedded Google Maps map.
 
 ### Design Choices
