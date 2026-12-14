@@ -19,4 +19,5 @@ The following external resources were used in the project:
 - **Bootstrap 5.3.8:** CSS and JavaScript framework – https://getbootstrap.com/
 - **Bootstrap Icons 1.13.2:** icon library – https://icons.getbootstrap.com/
 - **Google Maps:** embedded map in the website footer – https://www.google.com/maps/
+- **YouTube/Louis Vuitton:** embedded video – https://youtu.be/E90xFszDSEs
 - **Reveal.js:** HTML presentation framework – https://revealjs.com/themes/
